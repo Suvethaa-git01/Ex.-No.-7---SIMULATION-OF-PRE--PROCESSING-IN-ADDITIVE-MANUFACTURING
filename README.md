@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 7/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -40,16 +40,16 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-<img width="540" height="359" alt="Screenshot 2026-03-20 085715" src="https://github.com/user-attachments/assets/351fc714-62ce-4b0a-815b-743d6f03b8a5" />
-<img width="532" height="309" alt="Screenshot 2026-03-20 085736" src="https://github.com/user-attachments/assets/afc108fe-0e29-4fc4-9d19-eac3d0452f17" />
-<img width="535" height="285" alt="Screenshot 2026-03-20 085851" src="https://github.com/user-attachments/assets/30c13729-ba13-4ea6-8d8e-a292b9ce350d" />
-<img width="505" height="269" alt="Screenshot 2026-03-20 085914" src="https://github.com/user-attachments/assets/d6f7ca5c-1e38-40a7-b1f7-7ecc368179dc" />
-<img width="505" height="271" alt="Screenshot 2026-03-20 085938" src="https://github.com/user-attachments/assets/e9fa7441-57ab-409f-a68c-203b8af4c8be" />
-<img width="551" height="340" alt="Screenshot 2026-03-20 085959" src="https://github.com/user-attachments/assets/b3170c7b-4d5e-4f4a-a5fc-f34fff238750" />
+<img width="1053" height="555" alt="WhatsApp Image 2026-12-07 at 8 53 30 PM" src="https://github.com/user-attachments/assets/72971189-199e-43cc-90f5-6838db86b22f" />
+<img width="1057" height="543" alt="WhatsApp Image 2026-12-07 at 8 53 35 PM" src="https://github.com/user-attachments/assets/50df2796-c979-49a9-a0ea-7c43767b08a1" />
+<img width="1052" height="553" alt="WhatsApp Image 2026-12-07 at 8 53 39 PM" src="https://github.com/user-attachments/assets/0bf53047-c31a-4f5a-9586-ced85dca5c81" />
+<img width="1050" height="545" alt="WhatsApp Image 2026-12-07 at 8 53 48 PM" src="https://github.com/user-attachments/assets/708a5a8a-77c4-495b-be2d-16de4fb3bd95" />
+<img width="1052" height="551" alt="WhatsApp Image 2026-12-07 at 8 53 53 PM" src="https://github.com/user-attachments/assets/032099dd-0460-4493-9d78-9d8c965ee731" />
 
 
-### Name:RIFANA BARVEEN M
-### Register Number:212225040336
+
+### Name: SUVETHAA K
+### Register Number: 26016586
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
